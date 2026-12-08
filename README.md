@@ -16,4 +16,4 @@
 
 ## 归档
 
-- [2026-12-08](docs/2026-12-08.md) — sched_ext、KV Cache、TVM MetaSchedule，附 xv6
+- [2026-12-08](docs/2026-12-08.md) — sched_ext、KV Cache、TVM MetaSchedule，附 xv6；午间补充 AI Infra 书稿与 LLMServingSim
